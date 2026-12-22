@@ -3,7 +3,9 @@
 Windows 照片绳截图悬挂 MVP，采用 Python + PySide6 + Win32 全局快捷键。本地运行，无账号、无上传。
 
 第一次是看到的这个 Mac 版的V1.12版本提供悬挂样式 ：[1Capture](https://1capture.com/docs/cn/changelog)
+
 觉得有趣，于是 Vibe Coding 了个 Windows版本的
+
 提前前看到 Github 上也有个 Windows 版本的 [Clipline-Windows](https://github.com/wuliuliu265-coder/Clipline-Windows)
 
 此版本也移植到 Mac 了，未提交。
