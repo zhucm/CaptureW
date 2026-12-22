@@ -1,4 +1,5 @@
 # CaptureW
+<img width="2191" height="1120" alt="image" src="https://github.com/user-attachments/assets/847061da-4d1a-48d3-867f-30e50f2016ae" />
 
 Windows 照片绳截图悬挂 MVP，采用 Python + PySide6 + Win32 全局快捷键。本地运行，无账号、无上传。
 
