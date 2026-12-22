@@ -2,6 +2,12 @@
 
 Windows 照片绳截图悬挂 MVP，采用 Python + PySide6 + Win32 全局快捷键。本地运行，无账号、无上传。
 
+第一次是看到的这个 Mac 版的V1.12版本提供悬挂样式 ：[1Capture](https://1capture.com/docs/cn/changelog)
+觉得有趣，于是 Vibe Coding 了个 Windows版本的
+提前前看到 Github 上也有个 Windows 版本的 [Clipline-Windows](https://github.com/wuliuliu265-coder/Clipline-Windows)
+
+此版本也移植到 Mac 了，未提交。
+
 自动排列按截图时间从左到右排序，最新截图放在最右侧，整组保持居中；压缩和淘汰最早截图后，剩余图片仍保持时间顺序。主动拖动调整的位置作为用户布局偏好保留。
 
 参考 `v1.12.0.avif`：屏幕顶部微微下垂的绳子，彩色办公长尾夹夹住圆角缩略图，带阴影、轻微倾斜及新增时的摆动。点击缩略图查看大图，收起后仍留在照片绳上。
